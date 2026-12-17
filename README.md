@@ -1,5 +1,10 @@
 # MiniMax H3 – All-in-One Video Studio
-
+> [!IMPORTANT]
+> **Version 2 is now available!**
+>
+> 高解像度化・生成速度・省メモリ処理・顔補正などを強化したV2を公開しました。
+>
+> **[MiniMax H3 – All-in-One Video Studio V2](https://github.com/fukkun2705-commits/MiniMax-H3-All-in-One-Video-Studio-V2)**
 ### All-in-One ComfyUI Workflow for MiniMax H3
 
 **REF2VA / T2VA / I2VA / FLF2VA | 7-Clip Generation | Part Continuation | Face Refine | Latent Upscale | Audio Refine**
